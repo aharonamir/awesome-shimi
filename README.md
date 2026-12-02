@@ -55,6 +55,7 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 ## Token saving
 
 - [Agentic AI: How to Save on Tokens](https://share.google/KjIB9LYO0G4HCj7kX) - Towards Data Science.
+- [Traif-code (graft)](https://github.com/trailhq/Trail-Code) - Trail-code gives Claude Code, Cursor, Codex and other coding agents a map of your code, and what your team has learned about it.
 - [Caveman](https://github.com/JuliusBrussee/caveman) - Terse LLM replies to cut output tokens. Community feedback says the saving is minor and reasoning can suffer.
 - [Context-mode](https://github.com/mksglu/context-mode) - Context reduction for coding agents.
 - [Graphify](https://github.com/safishamsi/graphify) - Mentioned once, little feedback.
