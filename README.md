@@ -68,6 +68,7 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 ## Memory and knowledge
 
 - [I Spent 5 Days Debugging My OpenClaw Agent's Memory](https://share.google/uTfgKFAJL2EcEJm6b) - Post on X by Ramya Chinnadurai.
+- [Relate](https://github.com/relatedb/relate) - Embedded, open-source graph database for agents, queried with Cypher, in one file with no server. Has an agent skill and MCP endpoint. [Website](https://relatedb.ai/).
 - [Total Recall](https://recall.alexgreenshpun.com/) - Permanent memory system for agents, in beta.
 
 ## Protocols and standards
