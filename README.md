@@ -14,6 +14,7 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 - [Protocols and standards](#protocols-and-standards)
 - [Spec-driven development](#spec-driven-development)
 - [Agent tools and apps](#agent-tools-and-apps)
+- [Motion capture and hand tracking](#motion-capture-and-hand-tracking)
 - [Design patterns and architecture](#design-patterns-and-architecture)
 - [Security](#security)
 - [RAG](#rag)
@@ -87,6 +88,18 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 - [open-kritt](https://github.com/Kritt-ai/open-kritt) - Orchestrates agents that scan code for security vulnerabilities, supports Claude Code and Codex.
 - [Serena](https://github.com/oraios/serena) - Semantic code search that cuts unneeded context.
 - [vox-director](https://github.com/Alisa0808/vox-director) - Turns a one-line topic into a Vox-style explainer video.
+
+## Motion capture and hand tracking
+
+Free tools for hand, finger, and body motion analysis, for designers, 3D artists, and animators.
+
+- [FreeMoCap](https://github.com/freemocap/freemocap) - Free motion capture of body and hands with ordinary webcams.
+- [HaMeR](https://github.com/geopavlakos/hamer) - Reconstructs 3D hand models from a single image, using transformers.
+- [Kinovea](https://github.com/Kinovea/Kinovea) - Video tool to capture, annotate, compare, and measure motion. [Website](https://www.kinovea.org/).
+- [MediaPipe](https://github.com/google-ai-edge/mediapipe) - Google's cross-platform ML solutions for live video, including real-time hand landmark tracking (21 points per hand).
+- [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) - Curated models for the MuJoCo physics engine, including robotic hands.
+- [MyoSuite](https://github.com/MyoHub/myosuite) - Musculoskeletal models and tasks for simulating muscle and tendon control, built on MuJoCo.
+- [WiLoR](https://github.com/rolpotamias/WiLoR) - End-to-end 3D hand localization and reconstruction from images and video, in the wild.
 
 ## Design patterns and architecture
 
