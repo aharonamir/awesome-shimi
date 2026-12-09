@@ -52,6 +52,13 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 - [mattpocock/skills](https://github.com/mattpocock/skills) - Skill library, installed with `npx skills@latest add mattpocock/skills`. Includes the caveman skill.
 - [5 agent skills I use every day](https://www.aihero.dev/5-agent-skills-i-use-every-day) - Matt Pocock on the skills he relies on.
 
+
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - Guides coding agents on visual direction, product references, and checking the rendered result.
+- [Uizze](https://github.com/uizze/uizze) - UI design skills and product-reference tools for coding agents.
+- [Emil Design Engineering](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) - Guidance for polished UI interactions and component details.
+- [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) - Practical review rules for usable, accessible web interfaces.
+- [Impeccable](https://github.com/pbakaus/impeccable) - A design vocabulary and set of review and polish commands for AI-built interfaces.
+- [Make Interfaces Feel Better](https://github.com/jakubkrehel/make-interfaces-feel-better) - A skill for improving motion, typography, icons, and other UI details.
 ## Token saving
 
 - [Agentic AI: How to Save on Tokens](https://share.google/KjIB9LYO0G4HCj7kX) - Towards Data Science.
@@ -91,6 +98,8 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 - [Serena](https://github.com/oraios/serena) - Semantic code search that cuts unneeded context.
 - [vox-director](https://github.com/Alisa0808/vox-director) - Turns a one-line topic into a Vox-style explainer video.
 
+
+- [ThinkUI](https://github.com/Dionisselami/thinkui) - Hosted MCP server and agent skill for finding real product UI references.
 ## Motion capture and hand tracking
 
 Free tools for hand, finger, and body motion analysis, for designers, 3D artists, and animators.
@@ -143,6 +152,10 @@ LinkedIn posts, mostly in Hebrew unless noted.
 - [Build a team of agents from this post](https://www.linkedin.com/posts/tomer-van-cohen_%D7%91%D7%A1%D7%95%D7%A3-%D7%94%D7%A4%D7%95%D7%A1%D7%98-%D7%94%D7%96%D7%94-%D7%AA%D7%95%D7%9B%D7%9C%D7%95-%D7%9C%D7%94%D7%A8%D7%99%D7%9D-%D7%9C%D7%A2%D7%A6%D7%9E%D7%9B%D7%9D-%D7%A6%D7%95%D7%95%D7%AA-%D7%A9%D7%9C-share-7489033575778934784-s12X) - Tomer Van Cohen.
 - [You are missing Claude's capabilities](https://www.linkedin.com/posts/bar-shealtiel-ai_%D7%90%D7%AA%D7%9D-%D7%9E%D7%A4%D7%A1%D7%A4%D7%A1%D7%99%D7%9D-%D7%90%D7%AA-%D7%94%D7%99%D7%9B%D7%95%D7%9C%D7%95%D7%AA-%D7%A9%D7%9C-%D7%A7%D7%9C%D7%95%D7%93-%D7%A8%D7%95%D7%91-%D7%94%D7%90%D7%A0%D7%A9%D7%99%D7%9D-share-7477297785134911488-nCbc) - Bar Shealtiel.
 
+
+- [Claude entrepreneur-thinking prompts](https://www.instagram.com/p/DgsmkLtlWDM/) - Hebrew carousel with five custom prompts for strategic thinking and challenging assumptions; the author notes these are not an official Claude feature.
+- [Claude story-template prompt workflow](https://share.google/ofoV5g44jbhNlebkO) - Threads post describing a seven-prompt workflow for making branded story templates with Claude; the linked media was not readable during verification.
+- [Seven UI design skills for coding agents](https://www.linkedin.com/posts/artem-senenko-b3195927_7-skills-that-kill-ai-slop-1-thinkui-mcp-ugcPost-7536083206190718976-y9pn) - Artem Senenko's roundup of UI reference, design, and review tools.
 ## Podcasts and video
 
 - [Podcast episode](https://open.spotify.com/episode/49NpfO5MkrmtfxOtNgXyWf) - Spotify, current AI topics.
