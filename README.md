@@ -114,6 +114,7 @@ Free tools for hand, finger, and body motion analysis, for designers, 3D artists
 
 ## Design patterns and architecture
 
+- [9 multi-agent patterns every AI engineer should understand](https://x.com/RealMarvelX/status/2135691170894241952) - RealMarvelX's rundown of nine ways to wire agents together (sequential pipeline, router, parallel fan-out, orchestrator-workers, handoff, generator-verifier, voting, group chat, shared state), with when to use each.
 - [Choosing the Right Agentic Design Pattern](https://share.google/zqwr3hSKYo0YIwWY2) - Decision-tree approach to agent patterns.
 
 ## Security
