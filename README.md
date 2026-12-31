@@ -36,6 +36,7 @@ Inspired by [awesome-rust](https://github.com/rust-unofficial/awesome-rust). Con
 
 ## Claude Code
 
+- [4 extremely useful Claude Code skills that have nothing to do with coding](https://share.google/JP0hTI7ZPUmThIo94) - MakeUseOf on four non-coding skills: Remotion for programmatic video, OfficeCLI for Word/Excel/PowerPoint, Codebase to Course for turning a repo into an interactive course, and Teach for personal tutoring.
 - [Claude Code: The Complete Guide](https://sidbharath.com/blog/claude-code-the-complete-guide/) - Long guide to using Claude Code.
 - [Claude Code /voice](https://share.google/uWPHbrWbDc3XVjH89) - Hands-on test of voice input in Claude Code.
 - [Claude Code updates](https://letsai.co.il/claude-code-updates/) - Hebrew roundup of Claude Code changes.
